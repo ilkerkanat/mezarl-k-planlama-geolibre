@@ -126,7 +126,7 @@ jobs:
 
       - name: Build and upload release assets
         id: tauri
-        uses: tauri-apps/tauri-action@v1.0
+        uses: tauri-apps/tauri-action@v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NODE_OPTIONS: --max-old-space-size=4096
